@@ -200,7 +200,8 @@ export function initControls(container, state, config, api, emit) {
     let timerInterval = null;
 
     // Render the elapsed timer from the wall clock (minus paused time) rather than by
-    // counting ticks. A tick counter under-reports when the recorder tab is hidden - // Chrome throttles the interval to <=1Hz - which is what made the display read
+    // counting ticks. A tick counter under-reports when the recorder tab is hidden - 
+    // Chrome throttles the interval to <=1Hz - which is what made the display read
     // 119s for a 233s recording. Reading state.startedAt each tick is always correct,
     // and snaps to the true value the moment the tab regains focus.
     function _renderTimer() {

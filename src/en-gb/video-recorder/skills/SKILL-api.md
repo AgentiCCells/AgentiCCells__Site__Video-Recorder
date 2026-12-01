@@ -74,7 +74,7 @@ All events fire on `window`.
 | `tool:record:stop` | `{ durationMs, sizeBytes }` | MediaRecorder stops |
 | `tool:reset` | `{}` | newRecording() called |
 | `tool:save:progress` | `{ target, percent, message }` | save in progress |
-| `tool:save:complete` | `{ target, token?, folderId?, url? }` | save done |
+| `tool:save:complete` | `{ target, folderId?, url? }` | save done |
 | `tool:error` | `{ step, message }` | any pipeline error |
 
 ## Meta API

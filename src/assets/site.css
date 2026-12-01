@@ -11,7 +11,7 @@ header.top .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;align-items:cente
 header.top .brand{font-weight:700;text-decoration:none;color:var(--fg)}
 header.top nav{display:flex;flex-wrap:wrap;gap:.25rem 1rem;font-size:.95rem}
 main{padding:2rem 0 3rem}
-h1,h2,h3,h4,h5,.card,td{overflow-wrap:anywhere}
+h1,h2,h3,h4,h5,.card,td,code{overflow-wrap:anywhere}
 h1{font-size:2rem;line-height:1.2;margin:.2rem 0 1rem}
 h2{font-size:1.35rem;margin:2.2rem 0 .6rem}
 h3{font-size:1.05rem;margin:1.2rem 0 .3rem}

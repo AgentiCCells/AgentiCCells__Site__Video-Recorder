@@ -220,11 +220,6 @@
         },
         {
           "method": "GET",
-          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-pipeline.js",
-          "type": "script"
-        },
-        {
-          "method": "GET",
           "url": "https://video-recorder.agenticcells.site/core/sg-tool-api/v0/v0.1/v0.1.0/sg-tool-api-events.js",
           "type": "script"
         },
@@ -235,12 +230,17 @@
         },
         {
           "method": "GET",
-          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-events.js",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-pipeline.js",
           "type": "script"
         },
         {
           "method": "GET",
           "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-state.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-events.js",
           "type": "script"
         },
         {
@@ -362,7 +362,7 @@
     },
     {
       "page": "/en-gb/video-recorder/",
-      "label": "The tool, used once: recorded 2.1 s from the fake camera and microphone; downloaded recording-1-combined.mp4 (160402 bytes, MP4) and it played in the page; 2 request(s) while using it",
+      "label": "The tool, used once: recorded 2.1 s from the fake camera and microphone; downloaded recording-1-combined.mp4 (159666 bytes, MP4) and it played in the page; 2 request(s) while using it",
       "ok": true,
       "cookies": 0,
       "foreign": 0,
@@ -464,6 +464,11 @@
         },
         {
           "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-pipeline.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
           "url": "https://video-recorder.agenticcells.site/core/sg-tool-api/v0/v0.1/v0.1.0/sg-tool-api-events.js",
           "type": "script"
         },
@@ -474,17 +479,7 @@
         },
         {
           "method": "GET",
-          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-pipeline.js",
-          "type": "script"
-        },
-        {
-          "method": "GET",
           "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-state.js",
-          "type": "script"
-        },
-        {
-          "method": "GET",
-          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-events.js",
           "type": "script"
         },
         {
@@ -525,6 +520,11 @@
         {
           "method": "GET",
           "url": "https://video-recorder.agenticcells.site/components/sg-audio-viz/v0/v0.1/v0.1.0/sg-audio-viz.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-events.js",
           "type": "script"
         },
         {

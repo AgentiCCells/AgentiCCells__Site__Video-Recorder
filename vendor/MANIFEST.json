@@ -210,7 +210,7 @@
       "path": "/core/sg-recorder/v0/v0.1/v0.1.0/recorder-pipeline.js",
       "upstream": "https://github.com/the-cyber-boardroom/SGraph-AI__Tools/blob/a905a5cae8498d3f104234353b229c4c5c0af6e5/sgraph_ai_tools__static/core/sg-recorder/v0/v0.1/v0.1.0/recorder-pipeline.js",
       "upstream_sha256": "1fe9ea7d9727ce8d0cc4217eec8f0efdbdd8cc1d80e34e479dc554d403417296",
-      "vendored_sha256": "9cb05a6d6ac64aef2ff44c6348e04696c2f5f6c07a91f788a60326df24b3b9f9",
+      "vendored_sha256": "08c8ba4e9d5b444b0647c0a8c0682de9b3da9b32f11be31eb2605807d8fd906d",
       "changes": [
         "25 em dash(es) shown as \" - \""
       ]
@@ -324,7 +324,7 @@
       "path": "/en-gb/video-recorder/manifest.json",
       "upstream": "https://github.com/the-cyber-boardroom/SGraph-AI__Tools/blob/a905a5cae8498d3f104234353b229c4c5c0af6e5/sgraph_ai_tools__static/tools/v0/v0.1/v0.1.64/en-gb/video-recorder/manifest.json",
       "upstream_sha256": "99eb703481118ccbf0997d82291d9b8c70e569e9d8cf329bd729ca4528c7a5c8",
-      "vendored_sha256": "0be2617e279fd720c79f7376a5b0c8972d9acfb712c8284ddedf1d1f366bb638",
+      "vendored_sha256": "3a7fd4eddbbbcf8defc78d7bf7e4153bbfc26f7a160e82587e35a104b1228a26",
       "changes": [
         "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only",
         "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only",
@@ -333,6 +333,7 @@
         "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only",
         "removed the hand-offs to Video Publisher and YouTube Editor: those tools are not on this site, and they upload to other hosts",
         "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only",
+        "dropped token? from the save result: it came from the removed SG/Send save",
         "3 em dash(es) shown as \" - \""
       ]
     },
@@ -340,13 +341,14 @@
       "path": "/en-gb/video-recorder/skills/SKILL-api.md",
       "upstream": "https://github.com/the-cyber-boardroom/SGraph-AI__Tools/blob/a905a5cae8498d3f104234353b229c4c5c0af6e5/sgraph_ai_tools__static/tools/v0/v0.1/v0.1.63/en-gb/video-recorder/skills/SKILL-api.md",
       "upstream_sha256": "681d99ee90f121be1ff7b8f17787a7ad2492ddd880c56cbecd029ff65de58a06",
-      "vendored_sha256": "cfefe054d416dc6b978317e86e645c42117eb9a7c57ecbdcaaf435904cbd740a",
+      "vendored_sha256": "694e8920c11cd831f0fa327ca56fe0f9e13172f49b4cad9fb0978af1344365c4",
       "changes": [
         "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only",
         "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only",
         "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only",
         "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only",
         "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only",
+        "dropped token? from the save result: it came from the removed SG/Send save",
         "2 em dash(es) shown as \" - \""
       ]
     },
@@ -354,10 +356,11 @@
       "path": "/en-gb/video-recorder/skills/SKILL-browser.md",
       "upstream": "https://github.com/the-cyber-boardroom/SGraph-AI__Tools/blob/a905a5cae8498d3f104234353b229c4c5c0af6e5/sgraph_ai_tools__static/tools/v0/v0.1/v0.1.48/en-gb/video-recorder/skills/SKILL-browser.md",
       "upstream_sha256": "1dbb708137677aa3cf2864d7fdde5a51ee7b31f00bfe2ef290fdbf17e2452712",
-      "vendored_sha256": "152cb7c19ace09a948d2adbf28e1b99b227c8dcf19220b64b4d0214f31f10a18",
+      "vendored_sha256": "cb3a67b9f7b321457cb735d7d56cb692279db1dc28360c619e4df4e4d9f7aabc",
       "changes": [
         "pointed the example at this site instead of the upstream host",
         "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only",
+        "added a note: the guide's page.waitForEvent('tool:...') examples time out in Playwright (upstream note 6)",
         "4 em dash(es) shown as \" - \""
       ]
     },
@@ -408,7 +411,7 @@
       "path": "/en-gb/video-recorder/ui/ui-controls.js",
       "upstream": "https://github.com/the-cyber-boardroom/SGraph-AI__Tools/blob/a905a5cae8498d3f104234353b229c4c5c0af6e5/sgraph_ai_tools__static/tools/v0/v0.1/v0.1.63/en-gb/video-recorder/ui/ui-controls.js",
       "upstream_sha256": "478c6ee4806025688871b992f6d4037f9abff965eeca9541064f141dd9df70f3",
-      "vendored_sha256": "c2ccd32d983b885bd4db744492c9ec8666e64838be3919bb96ad82dcbf41a97a",
+      "vendored_sha256": "a918562f85f741ddccad0ced9763194f98dc08061693769a1fba0bcc81a11e53",
       "changes": [
         "20 em dash(es) shown as \" - \""
       ]
@@ -426,7 +429,7 @@
       "path": "/en-gb/video-recorder/ui/ui-recording-tab.js",
       "upstream": "https://github.com/the-cyber-boardroom/SGraph-AI__Tools/blob/a905a5cae8498d3f104234353b229c4c5c0af6e5/sgraph_ai_tools__static/tools/v0/v0.1/v0.1.64/en-gb/video-recorder/ui/ui-recording-tab.js",
       "upstream_sha256": "5439ee061dfa7ee5124396558aaa41d63cc9cbb19b7c75749592df3a088878d6",
-      "vendored_sha256": "8f781e9e12b018c2fcb704a6eb502ce70fc7b9ddb99d05fcdfa8667995d35ffb",
+      "vendored_sha256": "ef55a04eda5923cce1274dc53f82c57c4a0cf4077d25a9d3c55e9a82ab077e1a",
       "changes": [
         "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only",
         "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only; removed the hand-offs to Video Publisher and YouTube Editor: those tools are not on this site, and they upload to other hosts",

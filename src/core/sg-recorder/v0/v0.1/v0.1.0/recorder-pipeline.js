@@ -67,7 +67,8 @@ function _withTimeout(promise, ms, label) {
 /**
  * Choose the video mime type for a recorder.
  *
- * Fixed-size sources (canvas composites, camera) keep getBestMimeType() as-is - * on Chrome/Safari that is MP4/avc1, which QuickTime plays. Do NOT "upgrade" these
+ * Fixed-size sources (canvas composites, camera) keep getBestMimeType() as-is - 
+ * on Chrome/Safari that is MP4/avc1, which QuickTime plays. Do NOT "upgrade" these
  * to avc3: Chrome accepts it, but QuickTime has no avc3 support, so downloads were
  * reported as "media isn't compatible with QuickTime Player" (Chrome-recorded files
  * only - Safari rejects the avc3 variant and stayed on avc1, masking the bug).
@@ -166,7 +167,8 @@ class RecordingSession {
 
         this._recorders.set(name, rec);
         rec.start(100);
-        // Per-recorder media start. Recorders do NOT all start together - // the composite recorder starts after an async canvas build that can
+        // Per-recorder media start. Recorders do NOT all start together - 
+        // the composite recorder starts after an async canvas build that can
         // take seconds - so a single pipeline-level start time understates
         // the earlier-started tracks' real length (and a too-short EBML
         // Duration header makes players cut the tail: "lost last seconds").

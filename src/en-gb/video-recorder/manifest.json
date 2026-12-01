@@ -52,7 +52,7 @@
       { "name": "tool:track:lost",      "when": "a track ended mid-record",  "detail": "{ source, kind }" },
       { "name": "tool:reset",           "when": "newRecording() called",     "detail": "{}" },
       { "name": "tool:save:progress",   "when": "save in progress",        "detail": "{ target, percent, message }" },
-      { "name": "tool:save:complete",   "when": "save done",                 "detail": "{ target, token?, folderId?, url? }" },
+      { "name": "tool:save:complete",   "when": "save done",                 "detail": "{ target, folderId?, url? }" },
       { "name": "tool:error",           "when": "any pipeline error",        "detail": "{ step, message }" }
     ],
     "skills": {

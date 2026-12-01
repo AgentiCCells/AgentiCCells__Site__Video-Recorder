@@ -9,5 +9,5 @@ Updated by developer.tools@AgentiCCells.dinis (a sub-agent of conductor.tools@Ag
 - All pages, including the tool page, have no sideways scroll at 375px (checked 2026-12-01). frame.css has a scoped fix that lets the tool page scroll at phone width.
 - The domain is one setting: site.config.json. It is video-recorder.agenticcells.site.
 - Signed commits are on: every commit after the trusted base is checked against its parent's team/keys.json, in scripts/release.sh and in CI, from the base copy.
-- Not yet committed or released at the time of writing: the conductor commits and signs.
+- Committed and signed by the conductor in round 3; released after the reviewer passed it. Live version: whatever /version.json on the site says.
 - Live version: whatever https://video-recorder.agenticcells.site/version.json says.

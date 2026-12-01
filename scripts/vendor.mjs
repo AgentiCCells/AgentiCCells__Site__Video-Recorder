@@ -49,8 +49,8 @@ for (const p of cfg.files) {
       if (n !== (e.count ?? 1)) { console.error(`${p}: edit ${i} (${e.why}) matched ${n} times, expected ${e.count ?? 1}`); process.exit(1); }
       text = text.split(e.find).join(e.replace); used.set(i, n); applied.push(e.why);
     });
-    const dashes = (text.match(/—/g) || []).length;
-    if (dashes) { text = text.replace(/\s*—\s*/g, ' - '); applied.push(`${dashes} em dash(es) shown as " - "`); }
+    const dashes = (text.match(/\u2014/g) || []).length;
+    if (dashes) { text = text.replace(/[ \t]*\u2014[ \t]*/g, ' - '); applied.push(`${dashes} em dash(es) shown as " - "`); }
   }
   const out = binary ? orig : Buffer.from(text, 'utf8');
   const to = join('src', p);

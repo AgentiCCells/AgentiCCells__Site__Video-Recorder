@@ -3,7 +3,8 @@
  * Mounts the post-recording UI into an sg-layout tab panel:
  *   video player · per-track downloads
  *
- * Each recording tab owns its own blob references and upload state - * completely independent of global recording state.
+ * Each recording tab owns its own blob references and upload state - 
+ * completely independent of global recording state.
  * @module ui-recording-tab
  */
 

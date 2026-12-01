@@ -1,5 +1,7 @@
 # Video Recorder - Browser Automation Guide (Playwright)
 
+Note from this site: the tool's `tool:*` events are DOM events on the page, not Playwright page events, so `page.waitForEvent('tool:...')` in the examples below times out. Wait with `page.waitForFunction(() => window.__tool)` and poll `window.__tool.getStatus()` instead.
+
 ## Setup
 ```js
 await page.goto(origin + '/en-gb/video-recorder/');   // origin: wherever this site is served

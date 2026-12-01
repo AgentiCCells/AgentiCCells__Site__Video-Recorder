@@ -26,7 +26,8 @@ const navItems = [...pages.map((p) => [p.path, p.nav]).slice(0, 1), [cfg.tool_pa
 const navHtml = (cls) => `<header class="${cls}"><div class="wrap"><a class="brand" href="/">${esc(cfg.name)}</a><nav>${navItems.slice(1).map(([h, t]) => `<a href="${h}">${esc(t)}</a>`).join('')}${cfg.hub ? `<a href="${cfg.hub}/">All tools</a>` : ''}</nav></div></header>`;
 const footHtml = (cls) => `<footer class="${cls}"><div class="wrap">
 <p>${PROMISE} <a href="/how-to-check/">How to check</a>.</p>
-<p>${cfg.hub ? `Part of <a href="${cfg.hub}/">Tools</a>, a family of single-purpose browser tools. ` : ''}Version __VERSION__ · <a href="${repo}">Source</a> · Code Apache-2.0, text CC BY 4.0 · The tool is from <a href="${cfg.upstream.source}">SGraph-AI__Tools</a> (Apache-2.0) at commit <code>${cfg.upstream.commit.slice(0, 7)}</code>; <a href="${repo}/blob/dev/vendor/MANIFEST.json">every change we made</a>.</p>
+<p>${cfg.hub ? `Part of <a href="${cfg.hub}/">Tools</a>, a family of single-purpose browser tools. ` : ''}Version __VERSION__ · <a href="${repo}">Source</a> · Code Apache-2.0, text CC BY 4.0 · The tool is from <a href="${cfg.upstream.source}">SGraph-AI__Tools</a> (Apache-2.0) at commit <code>${cfg.upstream.commit.slice(0, 7)}</code>; <a href="${repo}/blob/dev/vendor/MANIFEST.json">every change we made</a>.</p>${(cfg.libraries || []).length ? `
+<p>Libraries served from this site: ${cfg.libraries.map((l) => `<a href="${l.href}">${esc(l.name)}</a> (${esc(l.licence)})`).join(', ')}.</p>` : ''}
 </div></footer>`;
 const metaHtml = (path, title, description) => `<link rel="canonical" href="${origin}${path}">
 <meta property="og:type" content="website">

@@ -269,6 +269,24 @@
       "find": "| **Download WebM** | Direct download — no encryption, no upload. |",
       "replace": "| **Download** | The buttons in the recording tab. Direct download to your device, no upload. The file is WebM or MP4, whichever your browser records. |",
       "why": "described the download buttons as they are in this version"
+    },
+    {
+      "file": "/en-gb/video-recorder/manifest.json",
+      "find": "\"detail\": \"{ target, token?, folderId?, url? }\"",
+      "replace": "\"detail\": \"{ target, folderId?, url? }\"",
+      "why": "dropped token? from the save result: it came from the removed SG/Send save"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-api.md",
+      "find": "`{ target, token?, folderId?, url? }`",
+      "replace": "`{ target, folderId?, url? }`",
+      "why": "dropped token? from the save result: it came from the removed SG/Send save"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-browser.md",
+      "find": "## Setup\n",
+      "replace": "Note from this site: the tool's `tool:*` events are DOM events on the page, not Playwright page events, so `page.waitForEvent('tool:...')` in the examples below times out. Wait with `page.waitForFunction(() => window.__tool)` and poll `window.__tool.getStatus()` instead.\n\n## Setup\n",
+      "why": "added a note: the guide's page.waitForEvent('tool:...') examples time out in Playwright (upstream note 6)"
     }
   ]
 }
