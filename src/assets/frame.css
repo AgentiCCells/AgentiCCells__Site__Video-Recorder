@@ -1,0 +1,16 @@
+/* The family frame around the vendored tool page (conductor.tools@AgentiCCells.dinis). CC BY 4.0.
+   Scoped to .acc-top and .acc-bottom so it does not change the tool's own styles. */
+.acc-top,.acc-bottom{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fbf8f2;color:#1f1d1a;overflow-wrap:anywhere}
+.acc-top{border-bottom:1px solid #e3ddd2}
+.acc-bottom{border-top:1px solid #e3ddd2;margin-top:2rem;color:#5f5a52;font-size:13px}
+.acc-top .wrap,.acc-bottom .wrap{max-width:58rem;margin:0 auto;padding:.6rem 1rem}
+.acc-top .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;align-items:center}
+.acc-top nav{display:flex;flex-wrap:wrap;gap:.2rem .9rem}
+.acc-top a,.acc-bottom a{color:#1f6f5c}
+.acc-top .brand{font-weight:700;color:#1f1d1a;text-decoration:none}
+.acc-bottom p{margin:.4rem 0}
+@media (prefers-color-scheme:dark){.acc-top,.acc-bottom{background:#15130f;color:#ece8e1;border-color:#2e2a24}.acc-bottom{color:#a59f95}.acc-top a,.acc-bottom a{color:#5cc0a3}.acc-top .brand{color:#ece8e1}}
+/* Fix for the tool page at phone width (upstream finding, see upstream-notes/): the tool fills one screen with no page
+   scroll, which leaves too little room for the controls on a phone. Under 700px the page scrolls instead and the tool
+   gets a fixed height (!important because the tool loads recorder.css after this file); ui-shell.js (vendor edit) stacks the controls above the preview at that width. */
+@media (max-width:699px){html,body{height:auto!important;overflow:auto!important}#layout-wrap{flex:none!important;height:1100px!important}}

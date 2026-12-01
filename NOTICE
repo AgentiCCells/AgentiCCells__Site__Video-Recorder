@@ -1,0 +1,9 @@
+Video Recorder (video-recorder.agenticcells.site)
+
+This site includes software from SGraph-AI__Tools
+https://github.com/the-cyber-boardroom/SGraph-AI__Tools
+at commit a905a5cae8498d3f104234353b229c4c5c0af6e5, licensed under the Apache License 2.0
+(vendor/LICENSE-SGraph-AI__Tools). SGraph-AI__Tools has no NOTICE file at that commit.
+
+The vendored files are modified. Each change is listed in vendor/MANIFEST.json, with a hash of each
+file before and after.

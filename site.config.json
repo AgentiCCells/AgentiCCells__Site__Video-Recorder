@@ -1,0 +1,15 @@
+{
+  "about": "The settings for this site. domain is the one setting for where it lives; hub.json live_address must match (the validator checks).",
+  "domain": "video-recorder.agenticcells.site",
+  "name": "Video Recorder",
+  "card_line": "Record camera, microphone or screen in your browser. No uploads, no tracking.",
+  "hub": "https://tools.agenticcells.site",
+  "tool_page": "/en-gb/video-recorder/",
+  "upstream": {
+    "source": "https://github.com/the-cyber-boardroom/SGraph-AI__Tools",
+    "commit": "a905a5cae8498d3f104234353b229c4c5c0af6e5"
+  },
+  "css_fixes": [
+    "under 700px wide the tool page scrolls instead of fitting the screen, so the recording controls have room on a phone"
+  ]
+}

@@ -3,8 +3,11 @@
   "name": "Video Recorder",
   "what_it_does": "Record your screen, camera and microphone in the browser: nothing is uploaded, no account, no tracking.",
   "owner": "AgentiCCells",
-  "team": "factory@AgentiCCells.dinis, instructed by Dinis Cruz",
-  "licence": { "code": "Apache-2.0", "text": "CC BY 4.0" },
+  "team": "conductor.tools@AgentiCCells.dinis and the tools team (see the hub team/), instructed by Dinis Cruz",
+  "licence": {
+    "code": "Apache-2.0",
+    "text": "CC BY 4.0"
+  },
   "repository": "https://github.com/AgentiCCells/AgentiCCells__Site__Video-Recorder",
   "live_address": "https://video-recorder.agenticcells.site",
   "version_from": "https://video-recorder.agenticcells.site/version.json"

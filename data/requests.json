@@ -1,0 +1,618 @@
+{
+  "date": "2026-12-01",
+  "how": "scripts/privacy-check.mjs (headless Chromium, a fresh profile per page, the built site served locally and shown here with its live address; requests to any other host are blocked and counted)",
+  "pages": [
+    {
+      "page": "/",
+      "label": "/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/how-to-use/",
+      "label": "/how-to-use/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/how-to-use/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/how-it-works/",
+      "label": "/how-it-works/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/how-it-works/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/limits/",
+      "label": "/limits/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/limits/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/how-to-check/",
+      "label": "/how-to-check/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/how-to-check/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/faq/",
+      "label": "/faq/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/faq/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/en-gb/video-recorder/",
+      "label": "/en-gb/video-recorder/ (the tool page)",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/assets/frame.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/manifest-loader/v0/v0.1/v0.1.0/manifest-loader.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/manifest.json",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-layout/v0.1.0/sg-layout.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/styles/recorder.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/styles/controls.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/styles/preview.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-recording-size/v0/v0.1/v0.1.0/sg-recording-size.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-video-player/v0/v0.1/v0.1.0/sg-video-player.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/base/v1/v1.0/v1.0.0/sg-component.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/api/recorder-api.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-tool-api/v0/v0.1/v0.1.0/sg-tool-api.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/api/recorder-pipeline.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/api/recorder-state.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/api/recorder-events.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/api/save-folder.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-capture/v0/v0.1/v0.1.1/sg-capture.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/ui/ui-shell.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-tool-api/v0/v0.1/v0.1.0/sg-tool-api-events.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-tool-api/v0/v0.1/v0.1.0/sg-tool-api-registry.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-pipeline.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-state.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-events.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-layout/v0.1.0/sg-layout-events.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/ui/ui-controls.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/ui/ui-recording-tab.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-layout/v0.1.0/sg-layout.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/tool-api/sg-tool-api-explorer/v0/v0.1/v0.1.0/sg-tool-api-explorer.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/tool-api/sg-tool-api-console/v0/v0.1/v0.1.0/sg-tool-api-console.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/tool-api/sg-tool-api-manifest/v0/v0.1/v0.1.0/sg-tool-api-manifest.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-audio-viz/v0/v0.1/v0.1.0/sg-audio-viz.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/merge-vertical.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/merge-infographic.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/camera-warmup.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-video-recorder/v0/v0.1/v0.1.2/sg-video-recorder.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/ui/ui-rec-indicator.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-audio-viz/v0/v0.1/v0.1.0/sg-audio-viz-draw.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-recording-size/v0/v0.1/v0.1.0/sg-recording-size.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-recording-size/v0/v0.1/v0.1.0/sg-recording-size.html",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-audio-viz/v0/v0.1/v0.1.0/sg-audio-viz.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-audio-viz/v0/v0.1/v0.1.0/sg-audio-viz.html",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/manifest.json",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/manifest.json",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/skills/SKILL-human.md",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/skills/SKILL-browser.md",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/skills/SKILL-api.md",
+          "type": "fetch"
+        }
+      ]
+    },
+    {
+      "page": "/en-gb/video-recorder/",
+      "label": "The tool, used once: recorded 2.1 s from the fake camera and microphone; downloaded recording-1-combined.mp4 (159960 bytes, MP4) and it played in the page; 2 request(s) while using it",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/assets/frame.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/manifest-loader/v0/v0.1/v0.1.0/manifest-loader.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/manifest.json",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-layout/v0.1.0/sg-layout.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/styles/recorder.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/styles/controls.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/styles/preview.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-recording-size/v0/v0.1/v0.1.0/sg-recording-size.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-video-player/v0/v0.1/v0.1.0/sg-video-player.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/base/v1/v1.0/v1.0.0/sg-component.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/api/recorder-api.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-tool-api/v0/v0.1/v0.1.0/sg-tool-api.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/api/recorder-pipeline.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/api/recorder-state.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/api/recorder-events.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/api/save-folder.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-capture/v0/v0.1/v0.1.1/sg-capture.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/ui/ui-shell.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-tool-api/v0/v0.1/v0.1.0/sg-tool-api-events.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-tool-api/v0/v0.1/v0.1.0/sg-tool-api-registry.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-pipeline.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-state.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/recorder-events.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-layout/v0.1.0/sg-layout-events.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/ui/ui-controls.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/ui/ui-recording-tab.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-layout/v0.1.0/sg-layout.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/tool-api/sg-tool-api-explorer/v0/v0.1/v0.1.0/sg-tool-api-explorer.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/tool-api/sg-tool-api-console/v0/v0.1/v0.1.0/sg-tool-api-console.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/tool-api/sg-tool-api-manifest/v0/v0.1/v0.1.0/sg-tool-api-manifest.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-audio-viz/v0/v0.1/v0.1.0/sg-audio-viz.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/merge-vertical.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/merge-infographic.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-recorder/v0/v0.1/v0.1.0/camera-warmup.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/core/sg-video-recorder/v0/v0.1/v0.1.2/sg-video-recorder.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/ui/ui-rec-indicator.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-audio-viz/v0/v0.1/v0.1.0/sg-audio-viz-draw.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-recording-size/v0/v0.1/v0.1.0/sg-recording-size.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-recording-size/v0/v0.1/v0.1.0/sg-recording-size.html",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-audio-viz/v0/v0.1/v0.1.0/sg-audio-viz.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-audio-viz/v0/v0.1/v0.1.0/sg-audio-viz.html",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/manifest.json",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/manifest.json",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/skills/SKILL-human.md",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/skills/SKILL-browser.md",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/en-gb/video-recorder/skills/SKILL-api.md",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-video-player/v0/v0.1/v0.1.0/sg-video-player.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://video-recorder.agenticcells.site/components/sg-video-player/v0/v0.1/v0.1.0/sg-video-player.html",
+          "type": "fetch"
+        }
+      ]
+    }
+  ]
+}

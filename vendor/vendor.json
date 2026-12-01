@@ -1,0 +1,274 @@
+{
+  "about": "What this site vendors from SGraph-AI__Tools, and every change made to it. Read by scripts/vendor.mjs.",
+  "source": "https://github.com/the-cyber-boardroom/SGraph-AI__Tools",
+  "commit": "a905a5cae8498d3f104234353b229c4c5c0af6e5",
+  "licence": "Apache-2.0",
+  "tool": "video-recorder",
+  "tool_page": "/en-gb/video-recorder/",
+  "not_vendored": {
+    "/en-gb/video-recorder/api/save-sg-send.js": "saving to SG/Send uploads to send.sgraph.ai; removed",
+    "/core/send-crypto/v1/v1.0/v1.0.1/": "only used by save-sg-send.js",
+    "/en-gb/video-publisher/, /en-gb/youtube-editor/": "other tools, reached only through the removed hand-offs"
+  },
+  "files": [
+    "/_common/favicon.svg",
+    "/components/base/v1/v1.0/v1.0.0/sg-component.js",
+    "/components/sg-audio-viz/v0/v0.1/v0.1.0/sg-audio-viz-draw.js",
+    "/components/sg-audio-viz/v0/v0.1/v0.1.0/sg-audio-viz.css",
+    "/components/sg-audio-viz/v0/v0.1/v0.1.0/sg-audio-viz.html",
+    "/components/sg-audio-viz/v0/v0.1/v0.1.0/sg-audio-viz.js",
+    "/components/sg-recording-size/v0/v0.1/v0.1.0/sg-recording-size.css",
+    "/components/sg-recording-size/v0/v0.1/v0.1.0/sg-recording-size.html",
+    "/components/sg-recording-size/v0/v0.1/v0.1.0/sg-recording-size.js",
+    "/components/sg-video-player/v0/v0.1/v0.1.0/sg-video-player.css",
+    "/components/sg-video-player/v0/v0.1/v0.1.0/sg-video-player.html",
+    "/components/sg-video-player/v0/v0.1/v0.1.0/sg-video-player.js",
+    "/components/tool-api/sg-tool-api-console/v0/v0.1/v0.1.0/sg-tool-api-console.js",
+    "/components/tool-api/sg-tool-api-explorer/v0/v0.1/v0.1.0/sg-tool-api-explorer.js",
+    "/components/tool-api/sg-tool-api-manifest/v0/v0.1/v0.1.0/sg-tool-api-manifest.js",
+    "/core/manifest-loader/v0/v0.1/v0.1.0/manifest-loader.js",
+    "/core/sg-capture/v0/v0.1/v0.1.1/sg-capture.js",
+    "/core/sg-layout/v0.1.0/sg-layout-events.js",
+    "/core/sg-layout/v0.1.0/sg-layout.css",
+    "/core/sg-layout/v0.1.0/sg-layout.js",
+    "/core/sg-recorder/v0/v0.1/v0.1.0/camera-warmup.js",
+    "/core/sg-recorder/v0/v0.1/v0.1.0/merge-infographic.js",
+    "/core/sg-recorder/v0/v0.1/v0.1.0/merge-vertical.js",
+    "/core/sg-recorder/v0/v0.1/v0.1.0/recorder-events.js",
+    "/core/sg-recorder/v0/v0.1/v0.1.0/recorder-pipeline.js",
+    "/core/sg-recorder/v0/v0.1/v0.1.0/recorder-state.js",
+    "/core/sg-tool-api/v0/v0.1/v0.1.0/sg-tool-api-events.js",
+    "/core/sg-tool-api/v0/v0.1/v0.1.0/sg-tool-api-registry.js",
+    "/core/sg-tool-api/v0/v0.1/v0.1.0/sg-tool-api.js",
+    "/core/sg-video-recorder/v0/v0.1/v0.1.2/sg-video-recorder.js",
+    "/en-gb/video-recorder/api/recorder-api.js",
+    "/en-gb/video-recorder/api/recorder-events.js",
+    "/en-gb/video-recorder/api/recorder-pipeline.js",
+    "/en-gb/video-recorder/api/recorder-state.js",
+    "/en-gb/video-recorder/api/save-folder.js",
+    "/en-gb/video-recorder/index.html",
+    "/en-gb/video-recorder/manifest.json",
+    "/en-gb/video-recorder/skills/SKILL-api.md",
+    "/en-gb/video-recorder/skills/SKILL-browser.md",
+    "/en-gb/video-recorder/skills/SKILL-human.md",
+    "/en-gb/video-recorder/styles/controls.css",
+    "/en-gb/video-recorder/styles/preview.css",
+    "/en-gb/video-recorder/styles/recorder.css",
+    "/en-gb/video-recorder/ui/ui-controls.js",
+    "/en-gb/video-recorder/ui/ui-rec-indicator.js",
+    "/en-gb/video-recorder/ui/ui-recording-tab.js",
+    "/en-gb/video-recorder/ui/ui-shell.js"
+  ],
+  "edits": [
+    {
+      "file": "/en-gb/video-recorder/index.html",
+      "find": "  <script type=\"module\" src=\"https://dev.sgraph.ai/_common/js/components/sg-site-header/v1/v1.0/v1.0.6/sg-site-header.js\"></script>\n",
+      "replace": "",
+      "why": "removed the site header script loaded from dev.sgraph.ai (another host); this site adds its own header"
+    },
+    {
+      "file": "/en-gb/video-recorder/index.html",
+      "find": "  <sg-site-header site=\"Send\">\n        <div slot=\"locale\" id=\"locale-picker\"></div>\n    </sg-site-header>\n\n",
+      "replace": "",
+      "why": "removed the site header element (its script is removed above)"
+    },
+    {
+      "file": "/en-gb/video-recorder/index.html",
+      "find": "  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n",
+      "replace": "  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <meta name=\"description\" content=\"Record your camera, microphone or screen in the browser. The recording stays on your device until you download it; nothing is uploaded.\">\n",
+      "why": "added a page description (the upstream page has none); this site needs one on every page"
+    },
+    {
+      "file": "/en-gb/video-recorder/api/recorder-api.js",
+      "find": "import { saveSendFile }                                          from './save-sg-send.js';\n",
+      "replace": "",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/api/recorder-api.js",
+      "find": "/**\n * Encrypt and upload the recording to SG/Send.\n * Reads access token from localStorage 'sgraph-send-token' or params.accessToken.\n * @param {{ filename?: string, accessToken?: string }} [params]\n * @returns {Promise<{ token: string, shareUrl: string }>}\n */\nasync function saveSendFileApi({ filename, accessToken } = {}) {\n    if (!state.blob) throw new Error('No recording available — call stopRecording() first');\n    const token = accessToken ?? localStorage.getItem('sgraph-send-token');\n    state.status = 'saving';\n    try {\n        const result = await saveSendFile(state.blob, { filename, accessToken: token });\n        state.status = 'stopped';\n        return result;\n    } catch (err) {\n        state.status = 'error';\n        throw err;\n    }\n}\n\n",
+      "replace": "",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/api/recorder-api.js",
+      "find": "    .register('saveSendFile',   saveSendFileApi,  { async: true,  events: [SGA_RECORDER.SAVE_PROGRESS, SGA_RECORDER.SAVE_COMPLETE] })\n",
+      "replace": "",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/api/recorder-api.js",
+      "find": "/**\n * Build the shared handoff payload from the last recording.\n * @returns {object}\n * @throws {Error} when no recording exists yet\n */\nfunction _handoffPayload() {\n    if (!state.blob) throw new Error('No recording to hand off — record something first.');\n    const name = config.recordingName || 'recording';\n    return {\n        blob:           state.blob,\n        audioBlob:      state.blobs?.audio || null,\n        suggestedTitle: config.recordingName || `Recording ${new Date().toLocaleDateString('en-GB')}`,\n        filename:       `${name.replace(/[^\\w-]+/g, '_')}.webm`,\n        sourceUrl:      location.href,\n        sourceTool:     'video-recorder',\n    };\n}\n\n/**\n * Open the Video Publisher with the last recording pre-loaded (new tab).\n * Popup blockers may require this to run from a user gesture.\n * @returns {Promise<{ opened: boolean }>}\n */\nasync function sendToPublisherApi() {\n    const { sendToPublisher } = await import('../../video-publisher/handoff/sg-publish-handoff.js');\n    return { opened: !!sendToPublisher(_handoffPayload()) };\n}\n\n/**\n * Open the YouTube Editor with the last recording pre-loaded (new tab).\n * @returns {Promise<{ opened: boolean }>}\n */\nasync function sendToYouTubeEditorApi() {\n    const { sendToYouTubeEditor } = await import('../../youtube-editor/handoff/sg-youtube-handoff.js');\n    return { opened: !!sendToYouTubeEditor(_handoffPayload()) };\n}\n\n",
+      "replace": "",
+      "why": "removed the hand-offs to Video Publisher and YouTube Editor: those tools are not on this site, and they upload to other hosts"
+    },
+    {
+      "file": "/en-gb/video-recorder/api/recorder-api.js",
+      "find": "    .register('setRecordingName',  setRecordingName,  { async: false })\n    .register('sendToPublisher',     sendToPublisherApi,     { async: true })\n    .register('sendToYouTubeEditor', sendToYouTubeEditorApi, { async: true });\n",
+      "replace": "    .register('setRecordingName',  setRecordingName,  { async: false });\n",
+      "why": "removed the hand-offs to Video Publisher and YouTube Editor: those tools are not on this site, and they upload to other hosts"
+    },
+    {
+      "file": "/en-gb/video-recorder/ui/ui-recording-tab.js",
+      "find": " *   video player · per-track downloads · SG/Send share\n",
+      "replace": " *   video player · per-track downloads\n",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/ui/ui-recording-tab.js",
+      "find": "import { saveSendFile } from '../api/save-sg-send.js';\nimport { sendToPublisher }     from '../../video-publisher/handoff/sg-publish-handoff.js';\nimport { sendToYouTubeEditor } from '../../youtube-editor/handoff/sg-youtube-handoff.js';\n\nconst SEND_URL = 'https://send.sgraph.ai';\n\n",
+      "replace": "",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only; removed the hand-offs to Video Publisher and YouTube Editor: those tools are not on this site, and they upload to other hosts"
+    },
+    {
+      "file": "/en-gb/video-recorder/ui/ui-recording-tab.js",
+      "find": "    const savedToken = localStorage.getItem('sgraph-send-token') ?? '';\n",
+      "replace": "",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/ui/ui-recording-tab.js",
+      "find": "                <div class=\"rec-tab__section\">\n                    <div class=\"rec-tab__section-title\">Share — SG/Send (encrypted link)</div>\n                    <div class=\"rec-share-row\">\n                        <input id=\"share-token\" class=\"rec-input\" type=\"password\"\n                               placeholder=\"SG/Send access token\"\n                               value=\"${_escAttr(savedToken)}\" />\n                        <button id=\"share-save-token\" class=\"rec-btn rec-btn--ghost-sm\">Save</button>\n                    </div>\n                    <button id=\"share-upload\" class=\"rec-btn rec-btn--upload\" ${!primaryBlob ? 'disabled' : ''}>\n                        ↑ Upload &amp; Share\n                    </button>\n                    <div class=\"rec-share-progress\" id=\"share-progress\" style=\"display:none\">\n                        <div class=\"rec-progress-bar\">\n                            <div class=\"rec-progress-fill\" id=\"share-fill\"></div>\n                        </div>\n                        <span class=\"rec-progress-label\" id=\"share-label\">0%</span>\n                    </div>\n                    <div class=\"rec-share-result\" id=\"share-result\" style=\"display:none\">\n                        <span class=\"rec-result-label\">Share token:</span>\n                        <code class=\"rec-result-token\" id=\"share-token-display\"></code>\n                        <a class=\"rec-result-link\" id=\"share-link\" target=\"_blank\" rel=\"noopener\">Open link</a>\n                        <button class=\"rec-btn rec-btn--copy\" id=\"share-copy\">Copy</button>\n                    </div>\n                </div>\n\n                <div class=\"rec-tab__section\">\n                    <div class=\"rec-tab__section-title\">Publish</div>\n                    <p style=\"font-size:11px;color:var(--rec-muted);margin:0 0 8px;line-height:1.5;\">\n                        Open Video Publisher (new tab) with this recording pre-loaded — it\n                        transcribes the audio, writes the title/description, and uploads to\n                        YouTube from one page.\n                    </p>\n                    <button id=\"send-publisher\" class=\"rec-btn rec-btn--upload\" ${!primaryBlob ? 'disabled' : ''}>\n                        🚀 Publish\n                    </button>\n                </div>\n\n                <div class=\"rec-tab__section\">\n                    <div class=\"rec-tab__section-title\">Send to YouTube</div>\n                    <p style=\"font-size:11px;color:var(--rec-muted);margin:0 0 8px;line-height:1.5;\">\n                        Open the recording in YouTube Editor (new tab) with this blob pre-loaded —\n                        set title, privacy, and upload to your channel.\n                    </p>\n                    <button id=\"send-youtube\" class=\"rec-btn rec-btn--upload\" ${!primaryBlob ? 'disabled' : ''}>\n                        ▶ Send to YouTube Editor\n                    </button>\n                </div>\n",
+      "replace": "",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only; removed the hand-offs to Video Publisher and YouTube Editor: those tools are not on this site, and they upload to other hosts"
+    },
+    {
+      "file": "/en-gb/video-recorder/ui/ui-recording-tab.js",
+      "find": "    // ── Hand-offs (shared helpers — same protocol, consume-once) ─────────────\n\n    const handoffPayload = () => ({\n        blob:           primaryBlob,\n        audioBlob:      blobs.audio || null,   // route-1 audio: publisher skips extraction\n        suggestedTitle: name || `Recording ${new Date().toLocaleDateString('en-GB')}`,\n        filename:       `${(name || 'recording').replace(/[^\\w-]+/g, '_')}.webm`,\n        sourceUrl:      location.href,\n        sourceTool:     'video-recorder',\n    });\n\n    container.querySelector('#send-publisher')?.addEventListener('click', () => {\n        if (primaryBlob) sendToPublisher(handoffPayload());\n    });\n\n    container.querySelector('#send-youtube')?.addEventListener('click', () => {\n        if (primaryBlob) sendToYouTubeEditor(handoffPayload());\n    });\n\n    // ── SG/Send share ─────────────────────────────────────────────────────────\n\n    const tokenInput   = container.querySelector('#share-token');\n    const saveTokenBtn = container.querySelector('#share-save-token');\n    const uploadBtn    = container.querySelector('#share-upload');\n    const progressEl   = container.querySelector('#share-progress');\n    const fillEl       = container.querySelector('#share-fill');\n    const labelEl      = container.querySelector('#share-label');\n    const resultEl     = container.querySelector('#share-result');\n\n    saveTokenBtn.addEventListener('click', () => {\n        const t = tokenInput.value.trim();\n        if (t) {\n            localStorage.setItem('sgraph-send-token', t);\n            saveTokenBtn.textContent = '✓ Saved';\n            setTimeout(() => { saveTokenBtn.textContent = 'Save'; }, 2000);\n        }\n    });\n\n    uploadBtn.addEventListener('click', async () => {\n        if (!primaryBlob) return;\n        const accessToken = tokenInput.value.trim() || localStorage.getItem('sgraph-send-token');\n        if (!accessToken) {\n            tokenInput.focus();\n            tokenInput.placeholder = '⚠ Token required';\n            return;\n        }\n\n        uploadBtn.disabled       = true;\n        progressEl.style.display = '';\n        resultEl.style.display   = 'none';\n\n        const ext      = primaryBlob.type.includes('mp4') ? 'mp4' : 'webm';\n        const filename = `${safeName}.${ext}`;\n\n        try {\n            const result = await saveSendFile(primaryBlob, { filename, accessToken }, (percent, message) => {\n                fillEl.style.width  = `${percent}%`;\n                labelEl.textContent = message ?? `${percent}%`;\n            });\n\n            progressEl.style.display = 'none';\n            resultEl.style.display   = '';\n\n            container.querySelector('#share-token-display').textContent = result.token;\n            const linkEl = container.querySelector('#share-link');\n            linkEl.href  = result.shareUrl;\n            container.querySelector('#share-copy').onclick =\n                () => navigator.clipboard.writeText(result.shareUrl);\n        } catch (err) {\n            progressEl.style.display = 'none';\n            uploadBtn.disabled       = false;\n            uploadBtn.textContent    = `Error: ${err.message}`;\n        }\n    });\n",
+      "replace": "",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only; removed the hand-offs to Video Publisher and YouTube Editor: those tools are not on this site, and they upload to other hosts"
+    },
+    {
+      "file": "/en-gb/video-recorder/ui/ui-shell.js",
+      "find": "        type: 'row', id: 'root', sizes: [0.33, 0.67],\n",
+      "replace": "        // Narrow screens (under 700px): controls above the preview instead of beside it.\n        type: window.innerWidth < 700 ? 'column' : 'row', id: 'root', sizes: window.innerWidth < 700 ? [0.5, 0.5] : [0.33, 0.67],\n",
+      "why": "on a phone the controls column was too narrow to use (a third of 375px); under 700px wide the controls now sit above the preview"
+    },
+    {
+      "file": "/en-gb/video-recorder/manifest.json",
+      "find": "and save to SG/Send.",
+      "replace": "and download to your device.",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/manifest.json",
+      "find": "\"mp4\", \"sg-send\", \"viz\"",
+      "replace": "\"mp4\", \"viz\"",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/manifest.json",
+      "find": "      { \"module\": \"sg-send-crypto\",    \"path\": \"/core/send-crypto/v1/v1.0/v1.0.1/sg-send-crypto.js\" },\n      { \"module\": \"sg-send-upload\",    \"path\": \"/core/send-crypto/v1/v1.0/v1.0.1/sg-send-upload.js\" },\n",
+      "replace": "",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only; the send-crypto files are not vendored"
+    },
+    {
+      "file": "/en-gb/video-recorder/manifest.json",
+      "find": "      { \"module\": \"sg-site-header\",          \"path\": \"/components/site-header/v1/v1.0/v1.0.2/sg-site-header.js\" },\n",
+      "replace": "",
+      "why": "removed the site header from the dependency list; it is not used on this site"
+    },
+    {
+      "file": "/en-gb/video-recorder/manifest.json",
+      "find": "All processing is local — no server calls except SG/Send upload.",
+      "replace": "All processing is local: no server calls.",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/manifest.json",
+      "find": " New: Publish button + sendToPublisher/sendToYouTubeEditor API actions hand the recording (incl. the separate audio stream) to Video Publisher / YouTube Editor via the shared consume-once handoff helpers.",
+      "replace": "",
+      "why": "removed the hand-offs to Video Publisher and YouTube Editor: those tools are not on this site, and they upload to other hosts"
+    },
+    {
+      "file": "/en-gb/video-recorder/manifest.json",
+      "find": "\"when\": \"upload in progress\"",
+      "replace": "\"when\": \"save in progress\"",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-api.md",
+      "find": "| `saveSendFile` | `{ filename?: string, accessToken?: string }` | `{ token, shareUrl }` | yes |\n",
+      "replace": "",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-api.md",
+      "find": "15 methods total.",
+      "replace": "14 methods total.",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-api.md",
+      "find": "| upload in progress |",
+      "replace": "| save in progress |",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-api.md",
+      "find": "## SG/Send token\n`saveSendFile` reads `localStorage.getItem('sgraph-send-token')` as the platform access token.\nPass `accessToken` explicitly to override: `window.__tool.saveSendFile({ accessToken: 'mytoken' })`.\n\n",
+      "replace": "",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-api.md",
+      "find": "methodCount: 15",
+      "replace": "methodCount: 14",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-browser.md",
+      "find": "await page.goto('https://tools.sgraph.ai/tools/v0/v0.1/v0.1.48/en-gb/video-recorder/');",
+      "replace": "await page.goto(origin + '/en-gb/video-recorder/');   // origin: wherever this site is served",
+      "why": "pointed the example at this site instead of the upstream host"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-browser.md",
+      "find": "// 4. Save to SG/Send\nconst saveComplete = page.waitForEvent('tool:save:complete', { timeout: 120_000 });\nawait page.evaluate(() => window.__tool.saveSendFile({ filename: 'test.webm' }));\nconst saved = await saveComplete;\nconsole.log(`Token: ${saved.detail.token}`);\nconsole.log(`URL: ${saved.detail.url}`);\n",
+      "replace": "// 4. The recording is in memory; download it from the recording tab, or read its status\nconst status = await page.evaluate(() => window.__tool.getStatus());\nconsole.log(`hasBlob: ${status.hasBlob}`);\n",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-human.md",
+      "find": " (except when you choose SG/Send)",
+      "replace": "",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-human.md",
+      "find": "### 7. (Optional) Compress\nExpand the **Compress** panel to reduce file size before saving. Choose resolution, format (MP4 or WebM), and bitrate. Click **Compress** — the preview updates to the compressed version.\n\n",
+      "replace": "",
+      "why": "removed the Compress step: there is no Compress panel in this version of the tool"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-human.md",
+      "find": "### 8. Save",
+      "replace": "### 7. Save",
+      "why": "renumbered after removing the Compress step"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-human.md",
+      "find": "| **SG/Send** | Encrypts and uploads. You get a shareable token link (e.g. `apple-brave-0742`). Recipient opens `send.sgraph.ai/#token`. |\n",
+      "replace": "",
+      "why": "removed saving to SG/Send (an upload to send.sgraph.ai, another host); recordings are saved to the device only"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-human.md",
+      "find": "| **SGraph Vault** | Enter vault ID and vault key. Video + metadata committed to your vault. |\n",
+      "replace": "",
+      "why": "removed saving to an SGraph Vault: it is not in this version of the tool, and it would upload to another host"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-human.md",
+      "find": "| **Local Folder** | Saves",
+      "replace": "| **Local Folder** (JS API `saveFolder`) | Saves",
+      "why": "said where the Local Folder option is: the JS API, not a button"
+    },
+    {
+      "file": "/en-gb/video-recorder/skills/SKILL-human.md",
+      "find": "| **Download WebM** | Direct download — no encryption, no upload. |",
+      "replace": "| **Download** | The buttons in the recording tab. Direct download to your device, no upload. The file is WebM or MP4, whichever your browser records. |",
+      "why": "described the download buttons as they are in this version"
+    }
+  ]
+}
