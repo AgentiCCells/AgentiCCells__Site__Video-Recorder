@@ -22,7 +22,7 @@ This copy cannot upload anything: saving to SG/Send and the hand-offs to the ups
 
 ## Fork and run your own
 
-You need Node 22 and git to build. The site itself has no dependencies. Two check tools need Playwright with Chromium: the privacy check and the share card. Install them outside the site with `npm install --no-save playwright` then `npx playwright install chromium`. The signature check needs `ssh-keygen` (OpenSSH 8.2 or later).
+You need Node 22 and git to build. The site itself has no dependencies. Two check tools need Playwright with Chromium: the privacy check and the share card. Install them with `npm install --no-save playwright` then `npx playwright install chromium`; `node_modules/` is in `.gitignore`, so the install is never committed. The signature check needs `ssh-keygen` (OpenSSH 8.2 or later).
 
 1. **Fork** this repository on GitHub, or clone it: `git clone https://github.com/AgentiCCells/AgentiCCells__Site__Video-Recorder`.
 2. **Change** these:

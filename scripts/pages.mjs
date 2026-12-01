@@ -129,7 +129,8 @@ ${footHtml('bottom')}
 const toolFile = join('_site', cfg.tool_page, 'index.html');
 let tool = readFileSync(toolFile, 'utf8');
 const once = (s, re, fn) => { const m = s.match(re); if (!m) throw new Error(`tool page: cannot find ${re}`); return s.replace(re, fn); };
-const toolDesc = (tool.match(/<meta name="description"[^>]*content="([^"]*)"/) || [])[1] || cfg.card_line;
+// The link preview uses this site's own line, not the upstream page's description (reviewer, round 3).
+const toolDesc = cfg.card_line;
 tool = once(tool, /<title[^>]*>[^<]*<\/title>/, () => `<title>${esc(cfg.name)}: the tool</title>`);
 tool = once(tool, /<\/head>/, () => `<link rel="stylesheet" href="/assets/frame.css">\n${metaHtml(cfg.tool_page, cfg.name, toolDesc)}\n</head>`);
 tool = once(tool, /<body([^>]*)>/, (m) => `${m}\n${navHtml('acc-top')}`);
